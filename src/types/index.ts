@@ -1,0 +1,12 @@
+export interface UserSettings {
+  username: string;
+  chatGoal: string;
+  systemPrompts: string;
+}
+
+export interface Message {
+  id: string;
+  role: "user" | "assistant";
+  content: string;
+  timestamp: Date;
+}
